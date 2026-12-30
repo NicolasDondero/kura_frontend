@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+
+# Build
+dist/
+
+# Variables de entorno locales (NUNCA subir secretos)
+.env
+.env.local
+.env.*.local
+
+# Logs / editor
+*.log
+.DS_Store

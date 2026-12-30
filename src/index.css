@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kura-50: #f0fdfa;
+  --color-kura-100: #ccfbf1;
+  --color-kura-200: #99f6e4;
+  --color-kura-500: #14b8a6;
+  --color-kura-600: #0d9488;
+  --color-kura-700: #0f766e;
+  --color-kura-800: #115e59;
+  --color-kura-900: #134e4a;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+}
